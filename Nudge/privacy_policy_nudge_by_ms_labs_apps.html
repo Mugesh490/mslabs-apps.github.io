@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Nudge by MS Labs Apps</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fb;
+      --card: #ffffff;
+      --text: #16181d;
+      --muted: #5a6270;
+      --border: #e3e6ec;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b22;
+        --text: #f0f2f5;
+        --muted: #9aa3b2;
+        --border: #2a2f3a;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; line-height: 1.25; }
+    h2 { margin-top: 28px; font-size: 1.15rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Nudge</h1>
+    <p class="meta">
+      Developer: <strong>MS Labs Apps</strong><br />
+      Effective Date: December 30, 2026<br />
+      Contact: <a href="mailto:mslabs.apps@gmail.com">mslabs.apps@gmail.com</a>
+    </p>
+
+    <p>
+      <strong>Nudge</strong> ("the App") is built by <strong>MS Labs Apps</strong> as an offline-first
+      productivity and task management application. Your privacy matters to us. This Privacy Policy
+      explains how the App handles your data and device permissions.
+    </p>
+
+    <h2>1. No Account &amp; Offline-First Data Storage</h2>
+    <p>
+      Nudge does <strong>not</strong> require an account, login, or cloud sync. All tasks, subtasks,
+      notes, categories, schedules, Eisenhower Matrix classifications, Pomodoro records, and app
+      preferences are stored locally on your device using an on-device Room database.
+    </p>
+    <p>
+      We do <strong>not</strong> collect, transmit, sell, or store your personal tasks or information
+      on any external server.
+    </p>
+
+    <h2>2. Permissions Used by the App</h2>
+    <p>Nudge requests only the permissions needed for features you choose to use:</p>
+    <ul>
+      <li><strong>Notifications &amp; Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>):</strong> Used to deliver task reminders, daily briefings, and persistent alarm-style reminders on time, even when the screen is locked or the device is idle.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Optional and requested only when you tap the voice input button to create, complete, or read tasks using English or Tamil voice commands. Voice recognition is handled via Android's built-in <code>SpeechRecognizer</code> service. Nudge does not record audio in the background or store audio files.</li>
+      <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used to reschedule your local reminders and alarms after your phone restarts.</li>
+      <li><strong>Vibration / Wake Lock:</strong> Used solely to alert you during active alarms and Pomodoro timer completions.</li>
+    </ul>
+
+    <h2>3. Local Backups &amp; Exports</h2>
+    <p>
+      When you export a JSON or CSV backup, the file is saved only to the location you choose on
+      your device via Android's system file picker. MS Labs Apps has no access to your exported files.
+    </p>
+
+    <h2>4. Third-Party Services &amp; Advertising</h2>
+    <p>
+      This version of Nudge does <strong>not</strong> include third-party advertising SDKs, behavioral
+      tracking, or analytics trackers. If future updates introduce optional features such as Google
+      AdMob or Google Play Billing, this Privacy Policy and the app's Google Play Data Safety section
+      will be updated prior to release.
+    </p>
+
+    <h2>5. Data Deletion</h2>
+    <p>
+      Because all data is stored locally on your device, you can delete your data at any time by:
+    </p>
+    <ul>
+      <li>Deleting individual tasks inside the App,</li>
+      <li>Clearing the App's storage in Android Settings, or</li>
+      <li>Uninstalling the App from your device.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Nudge is intended for general audiences aged 13 and above and does not knowingly collect personal
+      information from children under 13.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be posted on this page
+      with a revised effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions or feedback about this Privacy Policy or Nudge, please contact:<br />
+      <strong>MS Labs Apps</strong><br />
+      Email: <a href="mailto:mslabs.apps@gmail.com">mslabs.apps@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 MS Labs Apps. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
